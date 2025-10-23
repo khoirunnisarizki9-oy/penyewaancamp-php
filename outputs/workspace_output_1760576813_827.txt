@@ -1,0 +1,5 @@
+      <p class="nota-subtitle">Telp: 0882-0082-36358 / 0882-0059-07958</p>
+      <div class="current-time">
+        Dicetak pada: <?= format_tanggal_indonesia($tanggal_sekarang) ?> - Pukul <?= $waktu_sekarang ?> WIB
+      </div>
+    </div>

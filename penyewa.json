@@ -1,0 +1,40 @@
+[
+    {
+        "nik": "9001408050512059",
+        "nama": "rizki khoirunnisa",
+        "tanggal_sewa": "2025-10-16",
+        "waktu_sewa": "04:33:52",
+        "tanggal_kembali": "2025-10-17",
+        "barang": [
+            {
+                "id": 1,
+                "barang": "1 Set Alat Masak",
+                "harga": 25000,
+                "qty": 1,
+                "lama": 1,
+                "subtotal": 25000
+            }
+        ],
+        "total": 25000,
+        "metode_bayar": "dana"
+    },
+    {
+        "nik": "9001408050512059",
+        "nama": "rizki khoirunnisa",
+        "tanggal_sewa": "2025-12-16",
+        "waktu_sewa": "04:50:02",
+        "tanggal_kembali": "2025-12-17",
+        "barang": [
+            {
+                "id": 6,
+                "barang": "Carrier 60",
+                "harga": 40000,
+                "qty": 1,
+                "lama": 1,
+                "subtotal": 40000
+            }
+        ],
+        "total": 40000,
+        "metode_bayar": "bca"
+    }
+]

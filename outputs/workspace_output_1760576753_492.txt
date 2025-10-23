@@ -1,0 +1,27 @@
+total 712
+drwxr-xr-x 4 root root   4096 Oct 16 01:05 .
+drwxr-xr-x 1 root root    162 Oct 16 01:05 ..
+-rw-r--r-- 1 root root   2404 Oct 16 00:10 PERBAIKAN_WAKTU.txt
+-rw-r--r-- 1 root root   7266 Oct 15 17:29 PERUBAHAN.txt
+-rw-r--r-- 1 root root   6774 Oct 15 18:15 PERUBAHAN_V2.txt
+-rw-rw-rw- 1 root root    892 Oct 15 12:04 README.txt
+-rw-r--r-- 1 root root   4172 Oct 15 17:31 RINGKASAN_PERBAIKAN.md
+-rw-r--r-- 1 root root   5536 Oct 15 18:16 RINGKASAN_V2.1.md
+-rw-r--r-- 1 root root 492273 Oct 16 01:05 _workspace_rentcamp_v2.1_final_time_fixed.zip
+-rw-rw-rw- 1 root root   6233 Oct 15 12:04 alat.php
+-rw-rw-rw- 1 root root   4056 Oct 15 18:04 helpers.php
+-rw-rw-rw- 1 root root   5986 Oct 15 12:04 index.php
+-rw-rw-rw- 1 root root   2337 Oct 15 17:20 login.php
+-rw-rw-rw- 1 root root  94217 Oct 15 12:04 logo.png
+-rw-rw-rw- 1 root root    182 Oct 15 17:24 logout.php
+-rw-rw-rw- 1 root root   2591 Oct 15 18:11 nav_simple.php
+-rw-rw-rw- 1 root root   8942 Oct 16 00:24 nota.php
+drwxr-xr-x 2 root root     57 Oct 16 01:05 outputs
+-rw-r--r-- 1 root root      2 Oct 15 18:13 penyewa.json
+-rw-rw-rw- 1 root root   2977 Oct 15 18:06 penyewa.php
+-rw-rw-rw- 1 root root   3266 Oct 15 17:21 register.php
+-rw-rw-rw- 1 root root   5937 Oct 16 00:06 sewa.php
+-rw-rw-rw- 1 root root   9361 Oct 15 18:13 style.css
+-rw-rw-rw- 1 root root   3341 Oct 15 12:04 tentang.php
+drwxrwxrwx 2 root root   4096 Oct 15 18:07 uploads
+-rw-rw-rw- 1 root root      2 Oct 15 12:35 users.json

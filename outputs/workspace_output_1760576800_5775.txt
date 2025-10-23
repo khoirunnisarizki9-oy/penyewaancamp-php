@@ -1,0 +1,1 @@
+235:        <div class="info-label">Tanggal Sewa:</div>

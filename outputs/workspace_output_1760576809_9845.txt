@@ -1,0 +1,1 @@
+221:        Dicetak pada: <?= format_tanggal_indonesia($tanggal_sekarang) ?> - Pukul <?= $waktu_sekarang ?> WIB

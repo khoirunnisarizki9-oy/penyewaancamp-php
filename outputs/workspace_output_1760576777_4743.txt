@@ -1,0 +1,6 @@
+        <div class="info-label">Tanggal Sewa:</div>
+        <div class="info-value">
+          <strong><?= format_tanggal_indonesia($tanggal_sewa) ?></strong>
+          <span class="nota-meta">(Pukul <?= date('H:i', strtotime($waktu_sewa_data)) ?> WIB)</span>
+        </div>
+      </div>

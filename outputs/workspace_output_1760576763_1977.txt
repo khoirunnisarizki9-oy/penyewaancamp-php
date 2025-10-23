@@ -1,0 +1,609 @@
+/* =========================================
+   🟢 RentCamp Style v9 — Clean & Structured
+   ========================================= */
+
+/* === Basic Reset & Layout === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0fff4;
+  color: #233;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 12px;
+}
+
+/* === Navbar === */
+.nav {
+  background: #2e8b57;
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav .brand {
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav .brand img {
+  height: 28px; /* 🔹 logo lebih kecil dan rapi */
+  width: auto;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+.nav .menu a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 12px;
+  transition: opacity 0.2s ease;
+}
+
+.nav .menu a:hover {
+  opacity: 0.85;
+}
+
+/* === Card & Grid Layout === */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(46, 139, 87, 0.06);
+  margin-bottom: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* === Item (alat) Thumbnail & Info === */
+.thumb {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.item-title {
+  font-weight: 700;
+  color: #1e593a;
+  margin-bottom: 6px;
+}
+
+.item-price {
+  color: #1e593a;
+  font-weight: 600;
+}
+
+/* === Table Style === */
+.table-wrapper {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e6f2ea;
+  text-align: left;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(odd) {
+  background: #fbfffb;
+}
+
+/* === Buttons === */
+.btn {
+  background: #2e8b57;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.02);
+  background: #27ae60;
+}
+
+.btn.secondary,
+.btn-secondary {
+  background: #fff;
+  color: #2e8b57;
+  border: 1px solid #2e8b57;
+  padding: 6px 10px;
+}
+
+.btn.secondary:hover,
+.btn-secondary:hover {
+  background: #f0fff4;
+}
+
+.btn.small,
+.btn-small {
+  padding: 6px 8px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+/* 🆕 Button Primary */
+.btn-primary {
+  background: #2e8b57;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #27ae60;
+}
+
+/* 🆕 Button Danger */
+.btn-danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+/* === Nota (Invoice) === */
+.nota-wrap {
+  padding: 18px;
+}
+
+/* 🆕 Nota Header */
+.nota-header {
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2e8b57;
+  padding-bottom: 10px;
+}
+
+.nota-header h2 {
+  color: #2e8b57;
+  margin-bottom: 5px;
+}
+
+.nota-subtitle {
+  color: #666;
+  font-size: 14px;
+}
+
+/* 🆕 Nota Info Section */
+.nota-info {
+  margin: 20px 0;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.info-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.info-label {
+  font-weight: 600;
+  width: 180px;
+  color: #2e8b57;
+}
+
+.info-value {
+  flex: 1;
+  color: #333;
+}
+
+/* 🆕 Nota Table */
+.nota-table {
+  margin: 20px 0;
+}
+
+.nota-table thead {
+  background: #2e8b57;
+  color: white;
+}
+
+.nota-table th {
+  padding: 10px;
+  text-align: center;
+}
+
+.nota-table .total-row {
+  background: #e8f5e9;
+  font-weight: bold;
+  border-top: 2px solid #2e8b57;
+}
+
+/* 🆕 Nota Footer */
+.nota-footer {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff9e6;
+  border-left: 4px solid #f39c12;
+  border-radius: 4px;
+}
+
+.nota-footer ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.nota-footer li {
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🆕 Signature Section */
+.signature-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding: 20px 0;
+  gap: 40px;
+}
+
+.signature-box {
+  flex: 1;
+  text-align: center;
+}
+
+.signature-box p {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #2e8b57;
+}
+
+.signature-line {
+  height: 80px;
+  border-bottom: 2px solid #333;
+  margin: 10px 20px;
+}
+
+.signature-name {
+  margin-top: 10px;
+  font-weight: normal !important;
+  color: #333 !important;
+}
+
+.nota-footer-info {
+  border-top: 2px dashed #ccc;
+  padding-top: 15px;
+  margin-top: 20px;
+}
+
+/* === Footer === */
+.footer {
+  background: #2e8b57;
+  color: #fff;
+  text-align: center;
+  padding: 14px 0;
+  margin-top: 30px;
+  border-radius: 8px;
+}
+
+/* === Form === */
+.label-inline {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+/* 🆕 Barang Row - Form Sewa */
+.barang-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e6f2ea;
+}
+
+/* 🆕 Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 150px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #2e8b57;
+  font-size: 14px;
+}
+
+/* 🆕 Form Select & Input */
+.form-select,
+.form-input,
+select,
+input[type="number"],
+input[type="date"],
+input[type="text"],
+input[type="password"] {
+  padding: 8px 10px;
+  border: 1px solid #c7f0da;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.form-select:focus,
+.form-input:focus,
+select:focus,
+input:focus {
+  outline: none;
+  border-color: #2e8b57;
+  box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+}
+
+/* 🆕 Form Actions */
+.form-actions {
+  margin: 15px 0;
+  display: flex;
+  gap: 10px;
+}
+
+/* 🆕 User Info Section */
+.user-info {
+  background: #e8f5e9;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #2e8b57;
+}
+
+.user-info p {
+  margin: 5px 0;
+  color: #1e593a;
+}
+
+/* 🆕 Error Message */
+.error-message {
+  background: #ffebee;
+  color: #c0392b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  border-left: 4px solid #e74c3c;
+}
+
+/* 🆕 Empty State */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.empty-state p {
+  margin: 10px 0;
+}
+
+/* 🆕 Barang Detail in Table */
+.barang-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.barang-item {
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border-left: 3px solid #2e8b57;
+}
+
+.barang-item strong {
+  color: #2e8b57;
+}
+
+.barang-item small {
+  color: #666;
+}
+
+/* 🆕 Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* 🆕 Table Penyewa */
+.table-penyewa {
+  font-size: 14px;
+}
+
+.table-penyewa th {
+  background: #2e8b57;
+  color: white;
+  font-weight: 600;
+  padding: 10px;
+}
+
+.table-penyewa td {
+  padding: 10px;
+}
+
+/* === Hover & Transition Effects === */
+.card,
+.tool-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card:hover,
+.tool-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+button,
+.btn {
+  transition: transform 0.12s ease;
+}
+
+button:hover,
+.btn:hover {
+  transform: scale(1.02);
+}
+
+/* =========================================
+   🟩 Login Page Styles
+   ========================================= */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+  background: #f0fff4;
+}
+
+.login-box {
+  background: #fff;
+  padding: 28px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: 320px;
+}
+
+/* 🆕 Register Box - Wider for more fields */
+.register-box {
+  width: 380px;
+}
+
+.login-box h2 {
+  text-align: center;
+  color: #1e593a;
+  margin-bottom: 14px;
+}
+
+.login-box label {
+  display: block;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #2e8b57;
+  font-size: 14px;
+}
+
+.login-box input[type=text],
+.login-box input[type=password] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #e6f2ea;
+  border-radius: 6px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2ecc71;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 10px;
+}
+
+.login-box button:hover {
+  background-color: #27ae60;
+}
+
+.login-box .error {
+  color: #e74c3c;
+  background: #ffebee;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  margin-bottom: 10px;
+  border-left: 4px solid #e74c3c;
+}
+
+.login-box .daftar-link {
+  text-align: center;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e6f2ea;
+}
+
+.login-box .daftar-link a {
+  color: #2ecc71;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-box .daftar-link a:hover {
+  text-decoration: underline;
+}
+
+/* 🆕 Responsive Design */
+@media (max-width: 768px) {
+  .barang-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .form-group {
+    min-width: 100%;
+  }
+  
+  .login-box,
+  .register-box {
+    width: 90%;
+    max-width: 380px;
+  }
+  
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .nav .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .action-buttons {
+    flex-direction: row;
+  }
+}
+</style.css>

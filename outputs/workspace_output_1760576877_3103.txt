@@ -1,0 +1,16 @@
+/* 🆕 Nota Footer */
+.nota-footer {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff9e6;
+  border-left: 4px solid #f39c12;
+  border-radius: 4px;
+}
+
+.nota-footer ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.nota-footer li {
+  margin-bottom: 8px;

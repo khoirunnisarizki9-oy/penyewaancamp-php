@@ -1,0 +1,11 @@
+.nota-footer li {
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.signature-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding: 20px 0;
